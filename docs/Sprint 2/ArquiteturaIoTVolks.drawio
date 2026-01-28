@@ -1,0 +1,281 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36" scale="1" border="15" version="28.2.9">
+  <diagram name="Página-1" id="TP_uaePyWnAr_vYU0fmz">
+    <mxGraphModel grid="0" page="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-18" value="Sensores" style="swimlane;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="1">
+          <mxGeometry x="80" y="90" width="200" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-21" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.iot_thing_vibration_sensor;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-18">
+          <mxGeometry x="20" y="30" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-62" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.iot_thing_vibration_sensor;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-18">
+          <mxGeometry x="20" y="60" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-63" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.iot_thing_vibration_sensor;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-18">
+          <mxGeometry x="20" y="90" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-66" value="Sensor de torque" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-18">
+          <mxGeometry x="50" y="30" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-67" value="Sensor de presença &lt;strong data-start=&quot;1086&quot; data-end=&quot;1109&quot;&gt;KEYENCE&lt;/strong&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-18">
+          <mxGeometry x="50" y="56" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-68" value="Sensor de posição" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-18">
+          <mxGeometry x="50" y="86" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-70" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.iot_thing_vibration_sensor;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-18">
+          <mxGeometry x="20" y="120" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-71" value="Sensor de instalação" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-18">
+          <mxGeometry x="50" y="116" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-72" value="Sensor de verificação material da roda" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-18">
+          <mxGeometry x="50" y="150" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-73" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.iot_thing_vibration_sensor;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-18">
+          <mxGeometry x="20" y="154" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-64" value="Aplicação" style="swimlane;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="40" width="540" height="580" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-2" value="Cliente" style="swimlane;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontColor=#ffffff;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-64">
+          <mxGeometry x="322" y="40" width="200" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-5" value="Dashboard" style="swimlane;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-2">
+          <mxGeometry x="25" y="140" width="150" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-40" value="" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/other/Dashboard_Hub.svg;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-5">
+          <mxGeometry x="55.39" y="32" width="39.23" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-36" value="Portais Corporativos" style="swimlane;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-2">
+          <mxGeometry x="25" y="230" width="150" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-41" value="" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/general/Dashboard2.svg;" vertex="1" parent="eu8vUZKLiHQ5lo0406mP-36">
+          <mxGeometry x="56.35" y="34" width="37.32" height="26.34" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-39" value="Estações FIS" style="swimlane;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-2">
+          <mxGeometry x="25" y="40" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-42" value="" style="sketch=0;aspect=fixed;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#009999;shape=mxgraph.mscae.enterprise.ad_fs" vertex="1" parent="eu8vUZKLiHQ5lo0406mP-39">
+          <mxGeometry x="55.39" y="30" width="31" height="38.75" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-23" value="Servidor" style="swimlane;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontColor=#ffffff;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-64">
+          <mxGeometry x="15" y="40" width="290" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-10" value="&lt;b&gt;FIS-KERN&amp;nbsp;&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-23">
+          <mxGeometry x="20" y="40" width="250" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-11" value="&lt;ul&gt;&lt;li&gt;Interpreta dados vindos do DB2&lt;/li&gt;&lt;/ul&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="eu8vUZKLiHQ5lo0406mP-10">
+          <mxGeometry y="30" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-12" value="&lt;ul&gt;&lt;li&gt;Gera logs de produção e status de montagem&lt;/li&gt;&lt;/ul&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="eu8vUZKLiHQ5lo0406mP-10">
+          <mxGeometry y="60" width="250" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-13" value="&lt;ul&gt;&lt;li&gt;Coordena o fluxo de veículos na linha&lt;/li&gt;&lt;/ul&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="eu8vUZKLiHQ5lo0406mP-10">
+          <mxGeometry y="110" width="250" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-14" value="&lt;b&gt;FIS-eQS&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-23">
+          <mxGeometry x="20" y="210" width="250" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-15" value="&lt;ul&gt;&lt;li&gt;Interpreta dados vindos do DB2&lt;/li&gt;&lt;/ul&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="eu8vUZKLiHQ5lo0406mP-14">
+          <mxGeometry y="30" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-16" value="&lt;ul&gt;&lt;li&gt;Gera logs de produção e status de montagem&lt;/li&gt;&lt;/ul&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="eu8vUZKLiHQ5lo0406mP-14">
+          <mxGeometry y="60" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-17" value="&lt;ul&gt;&lt;li&gt;Coordena o fluxo de veículos na linha&lt;/li&gt;&lt;/ul&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="eu8vUZKLiHQ5lo0406mP-14">
+          <mxGeometry y="90" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-18" value="&lt;b&gt;Servidor Web&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-23">
+          <mxGeometry x="20" y="350" width="250" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-19" value="&lt;ul&gt;&lt;li&gt;Hospeda APIs REST e dashboards locais&lt;/li&gt;&lt;/ul&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="eu8vUZKLiHQ5lo0406mP-18">
+          <mxGeometry y="30" width="250" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-37" value="&lt;b&gt;DB2&amp;nbsp;&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-23">
+          <mxGeometry x="20" y="450" width="250" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-38" value="&lt;ul&gt;&lt;li&gt;Conectado ao Middleware&lt;/li&gt;&lt;/ul&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="eu8vUZKLiHQ5lo0406mP-37">
+          <mxGeometry y="30" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="_y4G3zijMr_ZYDTnGZ_E-64" source="eu8vUZKLiHQ5lo0406mP-19" target="_y4G3zijMr_ZYDTnGZ_E-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-82" value="Percepção" style="swimlane;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;" vertex="1" parent="1">
+          <mxGeometry x="50" y="40" width="280" height="480" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-27" value="Atuadores" style="swimlane;whiteSpace=wrap;html=1;startSize=20;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-82">
+          <mxGeometry x="30" y="320" width="200" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-10" value="Parafusadeiras industriais" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-27">
+          <mxGeometry x="50" y="30" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-16" value="Atuadores pneumáticos Festo DSBC" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-27">
+          <mxGeometry x="50" y="60" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-17" value="Relés Siemens Sirius 3RT" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-27">
+          <mxGeometry x="50" y="90" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-18" value="" style="points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.eip_elastic_ip_address;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-27">
+          <mxGeometry x="20" y="35.78" width="18.8" height="18.44" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-97" value="" style="points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.eip_elastic_ip_address;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-27">
+          <mxGeometry x="20" y="65.78" width="18.8" height="18.44" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-98" value="" style="points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.eip_elastic_ip_address;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-27">
+          <mxGeometry x="20" y="95.78" width="18.8" height="18.44" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-1" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.iot_thing_vibration_sensor;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-82">
+          <mxGeometry x="50" y="242" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-2" value="Sensores ópticos (Keyence / SICK)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-82">
+          <mxGeometry x="80" y="238" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-83" value="Comunicação" style="swimlane;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;" vertex="1" parent="1">
+          <mxGeometry x="400" y="40" width="310" height="890" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-102" value="Rede de comunicação" style="swimlane;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-83">
+          <mxGeometry x="14" y="40" width="280" height="630" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-75" value="PLC&amp;nbsp;" style="swimlane;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="B5MIT5lgVB0NkboD3PcS-102">
+          <mxGeometry x="27" y="40" width="239" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-76" value="&lt;ul&gt;&lt;li&gt;Atua como controlador lógico e edge&lt;/li&gt;&lt;li&gt;Leitura de sensores e atuadores&lt;/li&gt;&lt;li&gt;Leitura contínua de sensores Keyence, SICK&lt;/li&gt;&lt;li&gt;Publica informações via MQTT sobre &lt;strong data-end=&quot;1994&quot; data-start=&quot;1984&quot;&gt;TCP/IP&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-75">
+          <mxGeometry x="4" y="190" width="226" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-3" value="" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=#006EAF;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#1ba1e2;shape=mxgraph.mscae.oms.server_width_changes;fontColor=#ffffff;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-75">
+          <mxGeometry x="29" y="50" width="23.5" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-4" value="Siemens S7-1500 / S7-1200" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-75">
+          <mxGeometry x="69" y="47.5" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-5" value="" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=#006EAF;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#1ba1e2;shape=mxgraph.mscae.oms.server_width_changes;fontColor=#ffffff;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-75">
+          <mxGeometry x="29" y="92.5" width="23.5" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-6" value="Phoenix Contact ILC 131 ETH" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-75">
+          <mxGeometry x="69" y="90" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-7" value="" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=#006EAF;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#1ba1e2;shape=mxgraph.mscae.oms.server_width_changes;fontColor=#ffffff;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-75">
+          <mxGeometry x="29" y="132.5" width="23.5" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-8" value="Rockwell ControlLogix / MicroLogix" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-75">
+          <mxGeometry x="69" y="130" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-16" value="MQTT" style="swimlane;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="B5MIT5lgVB0NkboD3PcS-102">
+          <mxGeometry x="27" y="380" width="239" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-84" value="&lt;ul&gt;&lt;li&gt;Envio contínuo de dados&lt;/li&gt;&lt;/ul&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-16">
+          <mxGeometry x="4" y="36" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hqlMTnIczkMRvUWGTo4Q-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="B5MIT5lgVB0NkboD3PcS-102" source="_y4G3zijMr_ZYDTnGZ_E-16" target="_y4G3zijMr_ZYDTnGZ_E-75">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hqlMTnIczkMRvUWGTo4Q-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="B5MIT5lgVB0NkboD3PcS-102" source="_y4G3zijMr_ZYDTnGZ_E-75" target="_y4G3zijMr_ZYDTnGZ_E-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-90" value="&lt;b&gt;Gateway FIS-IoT local&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="B5MIT5lgVB0NkboD3PcS-102">
+          <mxGeometry x="27" y="490" width="239" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-91" value="&lt;ul&gt;&lt;li&gt;Recebe mensagens do PLC via &lt;strong data-end=&quot;2209&quot; data-start=&quot;2197&quot;&gt;MQTT/TCP&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-90">
+          <mxGeometry y="30" width="239" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-92" value="&lt;ul&gt;&lt;li&gt;Envia REST ao DB2 local&lt;/li&gt;&lt;/ul&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-90">
+          <mxGeometry y="80" width="239" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hqlMTnIczkMRvUWGTo4Q-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="B5MIT5lgVB0NkboD3PcS-102" source="_y4G3zijMr_ZYDTnGZ_E-16" target="_y4G3zijMr_ZYDTnGZ_E-90">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hqlMTnIczkMRvUWGTo4Q-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="B5MIT5lgVB0NkboD3PcS-102" source="_y4G3zijMr_ZYDTnGZ_E-90" target="_y4G3zijMr_ZYDTnGZ_E-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-103" value="Rede Física" style="swimlane;whiteSpace=wrap;html=1;startSize=23;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-83">
+          <mxGeometry x="14" y="720" width="286" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-105" value="&lt;ul&gt;&lt;li&gt;Ethernet Industrial (Profinet / Modbus TCP) entre PLCs e Gateway&lt;/li&gt;&lt;li&gt;Wi-Fi (IEEE 802.11) para dispositivos móveis de inspeção&lt;/li&gt;&lt;li&gt;Zigbee (IEEE 802.15.4) para sensores sem fio&lt;/li&gt;&lt;br/&gt;&lt;br/&gt;&lt;p data-start=&quot;3617&quot; data-end=&quot;3709&quot;&gt;&lt;/p&gt;&lt;/ul&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="B5MIT5lgVB0NkboD3PcS-103">
+          <mxGeometry y="40" width="278" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-108" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" edge="1" parent="_y4G3zijMr_ZYDTnGZ_E-83">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="720" as="sourcePoint" />
+            <mxPoint x="160" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-95" value="Processamento" style="swimlane;whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;startSize=23;" vertex="1" parent="1">
+          <mxGeometry x="760" y="40" width="320" height="480" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="_y4G3zijMr_ZYDTnGZ_E-95" source="_y4G3zijMr_ZYDTnGZ_E-24" target="eu8vUZKLiHQ5lo0406mP-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-24" value="Banco de Dados IBM DB2" style="swimlane;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-95">
+          <mxGeometry x="27" y="40" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="_y4G3zijMr_ZYDTnGZ_E-96" value="&lt;ul&gt;&lt;li&gt;Repositório principal de dados da linha de produção&lt;/li&gt;&lt;li&gt;Armazena dados dos sensores&lt;/li&gt;&lt;li&gt;Opera localmente, sem conexão com nuvem&lt;/li&gt;&lt;/ul&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-24">
+          <mxGeometry x="5" y="31" width="247" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-4" value="Serviço FIS-IoT" style="swimlane;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-95">
+          <mxGeometry x="27" y="190" width="260" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-5" value="&lt;ul&gt;&lt;li data-start=&quot;3431&quot; data-end=&quot;3476&quot;&gt;&lt;p data-start=&quot;3433&quot; data-end=&quot;3476&quot;&gt;Converte mensagens MQTT em registros SQL&lt;/p&gt;&lt;/li&gt;&lt;li data-start=&quot;3431&quot; data-end=&quot;3476&quot;&gt;&lt;p data-start=&quot;3433&quot; data-end=&quot;3476&quot;&gt;Aplica regras de negócio e rastreabilidade&lt;/p&gt;&lt;/li&gt;&lt;li data-start=&quot;3431&quot; data-end=&quot;3476&quot;&gt;&lt;p data-start=&quot;3433&quot; data-end=&quot;3476&quot;&gt;Fornece APIs REST para o FIS-KERN e FIS-eQS&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="eu8vUZKLiHQ5lo0406mP-4">
+          <mxGeometry x="4.5" y="40" width="245" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="eu8vUZKLiHQ5lo0406mP-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="89.99000000000001" />
+              <mxPoint x="310" y="-65.00999999999999" />
+            </Array>
+            <mxPoint x="260" y="89.99000000000001" as="sourcePoint" />
+            <mxPoint x="375" y="-65.00999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-6" value="&lt;b&gt;APIs internas e conectores REST&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="_y4G3zijMr_ZYDTnGZ_E-95">
+          <mxGeometry x="28.5" y="370" width="263" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-8" value="&lt;ul&gt;&lt;li&gt;Permitem consultas e relatórios.&lt;/li&gt;&lt;/ul&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="eu8vUZKLiHQ5lo0406mP-6">
+          <mxGeometry y="30" width="263" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-7" value="&lt;ul&gt;&lt;li&gt;Fazem a ponte entre DB2 ↔ sistemas FIS.&lt;/li&gt;&lt;/ul&gt;" style="text;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="eu8vUZKLiHQ5lo0406mP-6">
+          <mxGeometry y="60" width="263" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="B5MIT5lgVB0NkboD3PcS-111" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="_y4G3zijMr_ZYDTnGZ_E-95">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="287" y="325" />
+            </Array>
+            <mxPoint x="287" y="300.00000000000006" as="sourcePoint" />
+            <mxPoint x="405" y="325.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.001;entryY=0.039;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="_y4G3zijMr_ZYDTnGZ_E-82" target="_y4G3zijMr_ZYDTnGZ_E-83">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="eu8vUZKLiHQ5lo0406mP-7" target="eu8vUZKLiHQ5lo0406mP-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.059;entryY=0.243;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="eu8vUZKLiHQ5lo0406mP-7" target="eu8vUZKLiHQ5lo0406mP-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eu8vUZKLiHQ5lo0406mP-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="_y4G3zijMr_ZYDTnGZ_E-91" target="_y4G3zijMr_ZYDTnGZ_E-95">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="650" />
+              <mxPoint x="730" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hqlMTnIczkMRvUWGTo4Q-1" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" target="_y4G3zijMr_ZYDTnGZ_E-18">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="450" />
+              <mxPoint x="310" y="153" />
+            </Array>
+            <mxPoint x="280" y="450" as="sourcePoint" />
+            <mxPoint x="320" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

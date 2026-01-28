@@ -1,0 +1,418 @@
+# S4_EVTE_ROI_VPL_TIR.xlsx
+
+## Informações Gerais
+- A entrega deverá ser feita no GitHub, em formato de texto, dentro da pasta do GitHub do Grupo, dedicada a esta Sprint: "Sprint 4"
+- Mantenha a consistência terminológica com o TAPI
+- Insira as figuras como .png e tabelas no próprio .md
+- Cite obrigatoriamente as fontes usadas ao longo do texto – se houver, em uma seção de "Referências" ao final do arquivo. Use a norma ABNT.
+
+## Estrutura do Relatório
+
+### 1. Custos de Implementação
+
+A avaliação do investimento necessário para aquisição, instalação e manutenção do sistema IoT foi realizada através da elaboração de uma lista de materiais (Bill of Materials – BOM), contendo os valores do custo de cada componente obtidos por pesquisa de mercado junto a fornecedores homologados.
+
+#### 1.1 Resumo dos Custos por Categoria
+
+Com base na análise detalhada apresentada no documento S4_BOM.md, os custos de implementação foram organizados nas seguintes categorias:
+
+- **Hardware (equipamentos principais)**
+  - Total: **R$ 445.200,00**
+  - Componentes: sensores de torque (4 un.), sensores ópticos/presença (12 un.), sensores de temperatura PT100 (6 un.), atuadores pneumáticos (8 un.), parafusadeiras eletrônicas (3 un.), PLCs Siemens S7-1500 (3 un.), gateways FIS-IoT (2 un.), servidor IBM Power (1 un.) e switches industriais L3 (2 un.).
+
+- **Infraestrutura (cabos, racks, insumos)**
+  - Total: **R$ 44.520,00**
+  - Inclui: cabos industriais, patch panels, organizadores, dutos, racks e materiais de fixação.
+
+- **Serviços (instalação + configuração)**
+  - Total: **R$ 73.458,00**
+  - Inclui: instalação de sensores e atuadores, montagem de racks e painéis, configuração de PLCs e rede industrial, configuração de Gateway FIS-IoT e servidor.
+
+- **Software (licenças)**
+  - Total: **R$ 3.500,00**
+  - DB2 (proporcional ao uso no projeto de rodas e bancos).
+
+#### 1.2 Custo Total de Implementação
+
+- **Total geral estimado (Hardware + Infraestrutura + Serviços + Software)**  
+  - **R$ 566.678,00**
+
+> **Nota importante:** O valor de **R$ 566.678,00** representa o **investimento inicial total** do projeto e será utilizado nos cálculos financeiros desta planilha. Os custos de manutenção anual (estimados em R$ 50.212,00) **não serão incluídos** nos cálculos da planilha, pois representam custos recorrentes operacionais e não fazem parte do investimento inicial de implementação.
+
+### 2. Aquisição dos Materiais
+
+Para a aquisição dos materiais, foi considerado um financiamento com pagamento em 12 parcelas mensais e taxa de juros de 15% ao ano. A seguir, são apresentados os cálculos para diferentes modelos de financiamento, suas vantagens e a escolha do modelo mais adequado.
+
+#### 2.1 Conversão da Taxa de Juros
+
+A taxa de juros de 15% ao ano precisa ser convertida para taxa mensal equivalente, utilizando a fórmula de equivalência de taxas:
+
+**Fórmula:** (1 + taxa anual)^(1/12) - 1
+
+**Cálculo:**
+- Taxa anual: 15% = 0,15
+- Taxa mensal: (1 + 0,15)^(1/12) - 1
+- Taxa mensal: (1,15)^(1/12) - 1
+- Taxa mensal: 1,011715 - 1
+- **Taxa mensal: 0,011715 = 1,1715% ao mês**
+
+> **Observação:** A taxa de 15% ao ano foi transformada em mensal utilizando a fórmula de equivalência de taxas, resultando em 1,1715% ao mês. Esta conversão é necessária porque os pagamentos são mensais, e a taxa deve ser equivalente à taxa anual para manter a consistência dos cálculos financeiros.
+
+#### 2.2 Modelos de Financiamento Analisados
+
+Foram analisados três modelos principais de financiamento para o valor de R$ 566.678,00 em 12 parcelas mensais com taxa de juros de 1,1715% ao mês:
+
+##### 2.2.1 Sistema de Amortização Francês (Price)
+
+O Sistema Price caracteriza-se por parcelas fixas ao longo de todo o período de financiamento. O valor de cada parcela é calculado utilizando a fórmula de valor presente de uma série uniforme.
+
+**Fórmula:** PMT = PV × [i × (1 + i)^n] / [(1 + i)^n - 1]
+
+Onde:
+- PMT = valor da parcela
+- PV = valor presente (R$ 566.678,00)
+- i = taxa de juros mensal (1,1715%)
+- n = número de parcelas (12)
+
+**Cálculo:**
+- PMT = 566.678 × [0,011715 × (1,011715)^12] / [(1,011715)^12 - 1]
+- PMT = 566.678 × [0,011715 × 1,1500] / [1,1500 - 1]
+- PMT = 566.678 × 0,01348 / 0,1500
+- PMT = 566.678 × 0,08987
+- **PMT = R$ 50.896,00**
+
+**Vantagens do Sistema Price:**
+- Parcelas fixas facilitam o planejamento financeiro
+- Facilita a gestão de caixa pela previsibilidade dos valores
+- Ideal para empresas que buscam estabilidade nos pagamentos mensais
+- Permite melhor controle orçamentário
+
+**Desvantagens:**
+- Maior custo total de juros quando comparado ao SAC
+- Juros concentrados no início do financiamento
+
+##### 2.2.2 Sistema de Amortização Constante (SAC)
+
+No Sistema SAC, a amortização é constante em todas as parcelas, enquanto os juros diminuem ao longo do tempo, resultando em parcelas decrescentes.
+
+**Cálculo:**
+- Amortização mensal = R$ 566.678,00 / 12 = R$ 47.223,17
+
+**Primeira parcela:**
+- Juros = R$ 566.678,00 × 1,1715% = R$ 6.639,00
+- Parcela = R$ 47.223,17 + R$ 6.639,00 = R$ 53.862,17
+
+**Última parcela:**
+- Saldo devedor = R$ 47.223,17
+- Juros = R$ 47.223,17 × 1,1715% = R$ 553,00
+- Parcela = R$ 47.223,17 + R$ 553,00 = R$ 47.776,17
+
+**Vantagens do Sistema SAC:**
+- Menor custo total de juros
+- Parcelas decrescentes aliviam o fluxo de caixa ao longo do tempo
+- Amortização constante facilita o entendimento do sistema
+- Ideal para empresas que esperam melhorar sua capacidade de pagamento ao longo do tempo
+
+**Desvantagens:**
+- Parcelas iniciais mais altas podem impactar o fluxo de caixa no início
+- Requer maior capacidade de pagamento nos primeiros meses
+
+##### 2.2.3 Anuidade Antecipada
+
+No sistema de Anuidade Antecipada, os pagamentos são realizados no início de cada período, o que resulta em um menor custo total de juros, pois não há incidência de juros sobre o primeiro pagamento.
+
+**Fórmula:** PMT = PV / {[(1 - (1+i)^(-n)) / i] × (1+i)}
+
+Onde:
+- PMT = valor da parcela
+- PV = valor presente (R$ 566.678,00)
+- i = taxa de juros mensal (1,1715%)
+- n = número de parcelas (12)
+
+**Cálculo:**
+- PMT = 566.678 / {[(1 - (1,011715)^(-12)) / 0,011715] × (1,011715)}
+- PMT = 566.678 / {[(1 - 0,8696) / 0,011715] × 1,011715}
+- PMT = 566.678 / {[0,1304 / 0,011715] × 1,011715}
+- PMT = 566.678 / {11,13 × 1,011715}
+- PMT = 566.678 / 11,26
+- **PMT = R$ 50.306,00**
+
+**Total pago:** R$ 50.306,00 × 12 = **R$ 603.672,00**
+
+**Total de juros:** R$ 603.672,00 - R$ 566.678,00 = **R$ 36.994,00**
+
+**Vantagens da Anuidade Antecipada:**
+- Menor custo total de juros entre todos os modelos analisados
+- Economia significativa quando comparado aos outros sistemas
+- Pagamento no início reduz o saldo devedor imediatamente
+- Ideal para empresas com disponibilidade de caixa no início do projeto
+
+**Desvantagens:**
+- Requer disponibilidade de caixa no início de cada período
+- Pode impactar o fluxo de caixa inicial do projeto
+- Menos flexibilidade no planejamento mensal
+
+#### 2.3 Comparação dos Modelos
+
+| Modelo | Primeira Parcela | Última Parcela | Total Pago | Total de Juros |
+|--------|------------------|----------------|------------|----------------|
+| **SAC** | R$ 53.862,17 | R$ 47.776,17 | R$ 609.828,81 | R$ 43.150,81 |
+| **Price** | R$ 50.896,00 | R$ 50.896,00 | R$ 610.752,00 | R$ 44.074,00 |
+| **Anuidade Antecipada** | R$ 50.306,00 | R$ 50.306,00 | R$ 603.672,00 | R$ 36.994,00 |
+
+#### 2.4 Modelo Escolhido
+
+**O modelo escolhido foi a Anuidade Antecipada.**
+
+**Justificativa:**
+
+A Anuidade Antecipada foi escolhida por apresentar o **menor custo total de juros** entre todos os modelos analisados, resultando em uma economia significativa para o projeto.
+
+**Comparação de custos:**
+- **Anuidade Antecipada:** Total pago de R$ 603.672,00 (juros de R$ 36.994,00)
+- **Sistema Price:** Total pago de R$ 610.752,00 (juros de R$ 44.074,00) - **R$ 7.080,00 a mais**
+- **Sistema SAC:** Total pago de R$ 609.828,81 (juros de R$ 43.150,81) - **R$ 6.156,81 a mais**
+
+A economia de **R$ 6.156,81** em relação ao SAC e de **R$ 7.080,00** em relação ao Price representa uma redução significativa no custo do financiamento, tornando a Anuidade Antecipada a opção mais vantajosa financeiramente.
+
+**Tabela de Pagamentos - Anuidade Antecipada (12 parcelas):**
+
+| Parcela | Valor da Parcela | Total Pago Acumulado | Saldo Devedor Restante |
+|---------|------------------|----------------------|------------------------|
+| 0 | - | - | R$ 566.678,00 |
+| 1 | R$ 50.306,00 | R$ 50.306,00 | R$ 516.372,00 |
+| 2 | R$ 50.306,00 | R$ 100.612,00 | R$ 466.066,00 |
+| 3 | R$ 50.306,00 | R$ 150.918,00 | R$ 415.760,00 |
+| 4 | R$ 50.306,00 | R$ 201.224,00 | R$ 365.454,00 |
+| 5 | R$ 50.306,00 | R$ 251.530,00 | R$ 315.148,00 |
+| 6 | R$ 50.306,00 | R$ 301.836,00 | R$ 264.842,00 |
+| 7 | R$ 50.306,00 | R$ 352.142,00 | R$ 214.536,00 |
+| 8 | R$ 50.306,00 | R$ 402.448,00 | R$ 164.230,00 |
+| 9 | R$ 50.306,00 | R$ 452.754,00 | R$ 113.924,00 |
+| 10 | R$ 50.306,00 | R$ 503.060,00 | R$ 63.618,00 |
+| 11 | R$ 50.306,00 | R$ 553.366,00 | R$ 13.312,00 |
+| 12 | R$ 50.306,00 | R$ 603.672,00 | R$ 0,00 |
+| **Total** | **R$ 603.672,00** | - | - |
+
+#### 2.5 Conclusão da Seção 2
+
+Após a análise comparativa dos três modelos de financiamento (SAC, Price e Anuidade Antecipada), conclui-se que a **Anuidade Antecipada é a melhor opção** para o financiamento do investimento inicial de R$ 566.678,00.
+
+A principal vantagem da Anuidade Antecipada reside no **menor custo total pago**, resultando em uma economia de R$ 6.156,81 quando comparada ao Sistema SAC e de R$ 7.080,00 quando comparada ao Sistema Price. Esta economia significativa de juros torna o modelo de Anuidade Antecipada mais vantajoso financeiramente, reduzindo o custo total do financiamento e aumentando a rentabilidade do projeto.
+
+Além disso, o pagamento antecipado reduz imediatamente o saldo devedor, diminuindo a base de cálculo dos juros nos períodos subsequentes. Embora requeira disponibilidade de caixa no início de cada período, a economia gerada compensa esta necessidade, especialmente considerando que o projeto de IoT gerará economias crescentes ao longo do tempo, conforme demonstrado na análise de payback.
+
+Portanto, a Anuidade Antecipada representa a escolha mais eficiente do ponto de vista financeiro, minimizando os custos de financiamento e maximizando o retorno sobre o investimento do projeto.
+
+### 3. Definição do Lucro (Benefício) Líquido Mensal
+- Considerando uma meta de retorno do investimento (Payback simples) em até 4 meses, determine qual deve ser o lucro líquido mensal mínimo necessário para atingir essa meta. Apresente o cálculo utilizado.
+
+
+Para fazer o payback, começamos criando um fluxo de caixa para os 12 meses. Nos baseamos no fato de que em 4 meses, o investimento de R$ 566.678,00 deveria chegar no mínimo a um ponto de equilíbrio, ou seja, através das economias que o nosso projeto traria a Volkswagen, os custos do investimento chegariam a um ponto de "breakeven", que seria o "zero a zero" desse projeto. Assim, fizemos os cálculos mostrados abaixo, e percebemos que o ideal seria iniciar o primeiro mês, atingindo uma economia de R$ 106.000,00.
+
+    cálculos feitos, tomando como base um cenário hipotético, no qual a economia na linha de montagem aumentaria em 20% a cada mês, e que M=mês:
+        M1 = X  
+        M2 = X * 1,20  
+        M3 = X * 1,20²  
+        M4 = X * 1,20³  
+
+        e queremos que: M1 + M2 + M3 + M4 ≥ 566.678
+        Assim, somando as taxas, temos que:
+            X (1 + 1,2 + 1,44 + 1,728) = 5,368X
+            5,368X ≥ 566.678
+            X ≥ 105.500 (aprox.)
+
+        Isso significa que se o mês 1 começar com aproximadamente R$105.500,00, o payback já aconteceria no mês 4. Para ter uma garantia maior e deixar o valor mais arredondado, o grupo optou por iniciar com um valor de R$106.000,00. Após isso, bastou implementar o aumento de 20% ao longo dos meses (ex: economia dos mês 1 * 1,2 = economia do mês 2), e somar o valor da economia daquele mês com o acumulado do mês anterior, para enocntrar o valore acumulado atual, o que resultou nos seguintes valores:
+        | MÊS | ECONOMIA        | ACUMULADO       |
+        |-----|------------------|------------------|
+        | 0   | -R$ 566.678,00   | -R$ 566.678,00   |
+        | 1   | R$ 106.000,00    | -R$ 460.678,00   |
+        | 2   | R$ 127.200,00    | -R$ 333.478,00   |
+        | 3   | R$ 152.640,00    | -R$ 180.838,00   |
+        | 4   | R$ 183.168,00    | **R$ 2.330,00**  |
+
+        Como é mostrado, o payback ocorreu no mês 4, quando o acumulado conseguiu suprir o investimento em R$2.300,00. Além disso, vale lembrar que o projeto que está sendo desenvolvido não busca aumentar a receita da Volkswagen, mas sim sua economia sobre questões como retrabalhos e/ou ociosidade na produção. Por isso, quando tratamos do payback, estamos considerando "economia" e não receita ou lucro gerados.
+
+
+
+### 4. Cálculo e interpretação do ROI
+- Calcule o ROI do projeto utilizando os valores encontrados anteriormente e interprete o significado do resultado obtido, explicando o que ele representa em relação ao investimento.
+
+Para analisar a atratividade financeira do projeto, foi calculado o ROI (retorno sobre o investimento).Utilizamos a fórmula ROI = (ganho obtido - valor investido)/valor investido * 100. Assim, ficamos com a seguinte fórmula (já aplicada aos dados que o grupo encontrou):
+    ROI = (3.628.855,24 - 566.678,00)/ 566.678,00 * 100
+    ROI = 540,37% 
+Isso significa que a cada real investido, a Volkswagen estaria economizando, aproximadamente, R$5,40 no fluxo de caixa, ou seja, um retorno muito bom para uma empresa que já é referência no setor.
+
+### 5. Determinação do VPL e TIR
+- Calcule o Valor Presente Líquido (VPL) do projeto considerando uma Taxa Mínima de Atratividade (TMA) entre 10,8% e 13,9% ao ano (escolha um valor dentro desse intervalo). Explique o que a TMA representa com relação ao investimento.
+- Em seguida, determine a Taxa Interna de Retorno (TIR) aproximada, apresentando o método utilizado.
+
+#### 5.1 Escolha da Taxa Mínima de Atratividade (TMA)
+
+No momento de escolher a porcentagem para a TMA, o grupo decidiu fazer uma média dos valores dados no enunciado do artefato (10,8% e 13,9%). Isso porque, por ser o valor central do intervalo fornecido, representa uma taxa mais equilibrada entre risco e retorno para o projeto. Caso optássemos por uma taxa menor, 10,8%, por exemplo, estaríamos sendo mais conservadores, já caso optássemos por uma maior, mostraríamos uma posição de tomada de risco maior.
+
+**TMA escolhida:** 12,35% ao ano
+
+**Conversão para taxa mensal:**
+Como o fluxo de caixa foi elaborado em base mensal, foi necessário converter a taxa anual para mensal, utilizando a fórmula de equivalência de taxas:
+
+(1 + 0,1235)^(1/12) - 1 = 0,00975 = **0,975% ao mês**
+
+#### 5.2 O que é TMA e sua Representação
+
+A **Taxa Mínima de Atratividade (TMA)** representa a taxa de retorno mínima exigida pelos investidores ou pela empresa para aceitar um projeto de investimento. Ela reflete o custo de oportunidade do capital, ou seja, a rentabilidade que poderia ser obtida em uma alternativa de investimento de risco similar.
+
+A TMA é fundamental na análise de viabilidade financeira porque:
+
+1. **Estabelece um parâmetro de comparação:** Projetos com retorno superior à TMA são considerados atrativos, enquanto aqueles com retorno inferior devem ser rejeitados.
+
+2. **Reflete o custo de capital:** A TMA incorpora o custo do capital próprio e do capital de terceiros, considerando o risco do projeto.
+
+3. **Auxilia na tomada de decisão:** Serve como critério objetivo para avaliar se o projeto gera valor suficiente para compensar o risco assumido.
+
+4. **Considera o risco do investimento:** Projetos mais arriscados geralmente requerem uma TMA mais alta para compensar o risco adicional.
+
+No contexto deste projeto, a TMA de 12,35% ao ano (0,975% ao mês) representa a rentabilidade mínima esperada pela Volkswagen para investir no sistema IoT, considerando o risco do projeto e as alternativas de investimento disponíveis.
+
+#### 5.3 Cálculo do Valor Presente Líquido (VPL)
+
+O Valor Presente Líquido (VPL) é calculado trazendo todos os fluxos de caixa futuros para o valor presente, utilizando a TMA como taxa de desconto, e subtraindo o investimento inicial.
+
+**Fórmula do VPL:**
+VPL = -CF₀ + Σ [CFₙ / (1 + i)ⁿ]
+
+Onde:
+- CF₀ = Investimento inicial (R$ 566.678,00)
+- CFₙ = Fluxo de caixa no período n
+- i = Taxa de desconto (TMA mensal = 0,975%)
+- n = Período (mês)
+
+**Cálculo do VPL:**
+
+Com base no fluxo de caixa mensal do projeto (economias crescentes a 20% ao mês, iniciando em R$ 106.000,00 no mês 1), o VPL foi calculado descontando cada fluxo de caixa futuro:
+
+| Mês | Fluxo de Caixa | Valor Presente (VP) |
+|-----|----------------|---------------------|
+| 0 | -R$ 566.678,00 | -R$ 566.678,00 |
+| 1 | R$ 106.000,00 | R$ 104.976,34 |
+| 2 | R$ 127.200,00 | R$ 124.755,09 |
+| 3 | R$ 152.640,00 | R$ 148.260,37 |
+| 4 | R$ 183.168,00 | R$ 176.194,32 |
+| 5 | R$ 219.801,60 | R$ 209.391,35 |
+| 6 | R$ 263.761,92 | R$ 248.843,07 |
+| 7 | R$ 316.514,30 | R$ 295.727,96 |
+| 8 | R$ 379.817,16 | R$ 351.446,48 |
+| 9 | R$ 455.780,60 | R$ 417.663,02 |
+| 10 | R$ 546.936,72 | R$ 496.355,51 |
+| 11 | R$ 656.324,06 | R$ 589.874,57 |
+| 12 | R$ 787.588,87 | R$ 701.013,68 |
+
+**VPL = R$ 3.297.823,77**
+
+**Interpretação do VPL:**
+
+O VPL positivo de **R$ 3.297.823,77** indica que o projeto é **financeiramente viável** e altamente atrativo. Este valor representa o ganho adicional em termos de valor presente que o projeto proporciona além do retorno mínimo exigido (TMA). 
+
+Um VPL positivo significa que:
+- O projeto gera valor superior ao custo de oportunidade do capital
+- O retorno do investimento supera a TMA de 12,35% ao ano
+- A implementação do sistema IoT é recomendada do ponto de vista financeiro
+- O projeto adiciona valor de aproximadamente R$ 3,3 milhões em termos de valor presente líquido
+
+#### 5.4 Determinação da Taxa Interna de Retorno (TIR)
+
+A Taxa Interna de Retorno (TIR) é a taxa de desconto que torna o VPL igual a zero. Ela representa a rentabilidade efetiva do projeto, ou seja, a taxa de retorno que o investimento proporciona.
+
+**Método utilizado:** Interpolação linear entre duas taxas de desconto
+
+Para determinar a TIR, foram realizados testes com diferentes taxas de desconto até encontrar a taxa que resulta em VPL próximo de zero:
+
+**Teste 1 - Taxa de 10% ao ano (0,797% ao mês):**
+- VPL calculado: **R$ 1.384.723,04** (positivo)
+
+**Teste 2 - Taxa de 35% ao ano (2,53% ao mês):**
+- VPL calculado: **-R$ 31.954,27** (negativo)
+
+**Interpolação linear para encontrar a TIR:**
+
+Como o VPL muda de sinal entre 10% e 35%, a TIR está neste intervalo. Utilizando interpolação linear:
+
+TIR ≈ 10% + [(35% - 10%) × (1.384.723,04) / (1.384.723,04 + 31.954,27)]
+TIR ≈ 10% + [25% × 0,977]
+TIR ≈ **34,44% ao ano**
+
+**TIR calculada pela função do Excel/Sheets:** **33,50% ao ano**
+
+**Interpretação da TIR:**
+
+A TIR de aproximadamente **33,50% ao ano** é significativamente superior à TMA de 12,35% ao ano, confirmando a alta atratividade do projeto. 
+
+A TIR indica que:
+- O projeto oferece uma rentabilidade efetiva de aproximadamente 33,50% ao ano
+- Esta rentabilidade é quase 3 vezes superior à TMA exigida
+- O projeto é altamente recomendado, pois a TIR supera amplamente o custo de oportunidade do capital
+- Há uma margem de segurança significativa entre a TIR e a TMA, reduzindo o risco do investimento
+
+**Regra de decisão:** Quando TIR > TMA, o projeto deve ser aceito. Neste caso, 33,50% > 12,35%, confirmando a viabilidade financeira do projeto.
+    
+
+### 6. Conclusão sobre a Análise Financeira
+
+Com base nos resultados obtidos através das análises de Payback, ROI, VPL e TIR, pode-se concluir que o **projeto de implementação do sistema IoT na linha de montagem da Volkswagen é financeiramente viável e altamente recomendado**.
+
+#### 6.1 Síntese dos Resultados
+
+Os principais indicadores financeiros analisados apresentaram resultados extremamente favoráveis:
+
+1. **Payback Simples:** O retorno do investimento ocorre no **4º mês**, superando significativamente a meta estabelecida de 4 meses. O investimento inicial de R$ 566.678,00 é recuperado através das economias geradas pelo projeto, demonstrando um retorno rápido e eficiente.
+
+2. **ROI (Retorno sobre Investimento):** O ROI de **540,37%** indica que para cada real investido, a Volkswagen obtém um retorno de aproximadamente R$ 5,40 em economias. Este resultado excepcional demonstra a alta rentabilidade do projeto.
+
+3. **VPL (Valor Presente Líquido):** O VPL de **R$ 3.297.823,77**, calculado com uma TMA de 12,35% ao ano, confirma que o projeto gera valor significativo além do retorno mínimo exigido. Este valor positivo indica que o projeto adiciona aproximadamente R$ 3,3 milhões em valor presente líquido.
+
+4. **TIR (Taxa Interna de Retorno):** A TIR de **33,50% ao ano** é quase 3 vezes superior à TMA de 12,35% ao ano, demonstrando uma rentabilidade efetiva excepcional e uma ampla margem de segurança em relação ao custo de oportunidade do capital.
+
+#### 6.2 Análise de Viabilidade
+
+Todos os indicadores financeiros apontam para a **viabilidade e atratividade do projeto**:
+
+- **Payback rápido:** Recuperação do investimento em apenas 4 meses
+- **Alto retorno:** ROI de 540,37% supera significativamente as expectativas
+- **Geração de valor:** VPL positivo de R$ 3,3 milhões indica criação de valor
+- **Rentabilidade superior:** TIR de 33,50% supera amplamente a TMA de 12,35%
+
+#### 6.3 Considerações Finais
+
+O projeto de implementação do sistema IoT na linha de montagem da Volkswagen, especificamente para as operações de montagem de rodas e bancos, apresenta características financeiras excepcionais que justificam sua implementação:
+
+1. **Retorno rápido do investimento:** O payback de 4 meses permite que a empresa recupere rapidamente o capital investido, reduzindo o risco financeiro.
+
+2. **Alta rentabilidade:** Os indicadores ROI, VPL e TIR demonstram que o projeto não apenas é viável, mas também altamente lucrativo, gerando retornos significativamente superiores ao custo de oportunidade do capital.
+
+3. **Economias crescentes:** O modelo de crescimento de 20% mensal nas economias demonstra o potencial escalável do projeto, com benefícios que aumentam ao longo do tempo.
+
+4. **Financiamento otimizado:** A escolha do modelo de Anuidade Antecipada minimiza os custos de financiamento, reduzindo ainda mais o investimento líquido necessário.
+
+#### 6.4 Recomendação
+
+Com base na análise financeira completa, **recomenda-se fortemente a implementação do projeto**. Os indicadores financeiros demonstram que o investimento de R$ 566.678,00 gera retornos excepcionais, com payback rápido, alta rentabilidade e criação significativa de valor para a Volkswagen.
+
+O projeto não apenas é financeiramente viável, mas representa uma oportunidade estratégica de modernização da linha de montagem, com benefícios que vão além dos aspectos financeiros, incluindo melhoria na qualidade, redução de retrabalhos e aumento da eficiência operacional.
+
+### 7. Referências
+
+<br><a name="ref1">[1]:</a> ASSAF NETO, A. Finanças corporativas e valor. 6. ed. São Paulo: Atlas, 2014.
+
+<br><a name="ref2">[2]:</a> BRIGHAM, E. F.; HOUSTON, J. F. Fundamentos da administração financeira. 14. ed. Porto Alegre: AMGH, 2015.
+
+<br><a name="ref3">[3]:</a> GITMAN, L. J. Princípios de administração financeira. 12. ed. São Paulo: Pearson, 2010.
+
+<br><a name="ref4">[4]:</a> KUKLA, M.; KUKLA, K.; ŁOBOS, K. Low-Cost Digitalization Solution through Scalable IIoT. Applied Sciences, v. 12, n. 17, p. 8571, 2022. Disponível em: https://www.mdpi.com/2076-3417/12/17/8571
+. Acesso em: 15 nov. 2024.
+
+<br><a name="ref5">[5]:</a> ROSS, S. A.; WESTERFIELD, R. W.; JAFFE, J. Administração financeira: corporate finance. 10. ed. São Paulo: Atlas, 2015.
+
+<br><a name="ref6">[6]:</a> SLIMSTOCK. Lista de materiais (Bill of Materials – BOM): dicas para elaboração. 2024. Disponível em: https://www.slimstock.com/pt/blog/lista-de-materiais-bom/
+. Acesso em: 15 nov. 2024.
+
+<br><a name="ref7">[7]:</a> VOLKSWAGEN. Documentação interna do projeto. Arquitetura-IoT-Projeto.md. Sprint 2 – Seção de especificações técnicas e custos de componentes, 2024.

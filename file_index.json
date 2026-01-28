@@ -1,0 +1,33 @@
+{
+  "repository": "2025-2B-T19-IN04-G02",
+  "files": [
+    "assets/sprint1/Canvas_pdv.png",
+    "assets/sprint1/processo_asis_projeto.jpg",
+    "assets/sprint1/persona1.png",
+    "assets/sprint1/Riscos.png",
+    "assets/sprint1/Oportunidades.png",
+    "assets/sprint1/jornada1.png",
+    "assets/sprint2/ArquiteturaIoT.png",
+    "assets/sprint2/Riscos.png",
+    "assets/sprint2/Oportunidades.png",
+    "templates.md",
+    "README.md",
+    "docs/Sprint 3/S3_KPIs_Operacionais_Economicos.md",
+    "docs/Sprint 3/S3_MatrizDeRiscos.xlsx",
+    "docs/Sprint 4/S4_MatrizDeRiscos.xlsx",
+    "docs/Sprint 4/S4_BOM.md",
+    "docs/Sprint 4/S4_EVTE_ROI_VPL_TIR.xlsx",
+    "docs/Sprint 1/S1_Canvas_PropostaDeValor.md",
+    "docs/Sprint 2/PO.ipynb",
+    "docs/Sprint 2/S2_Otimizacao_SupplyChain_Dashboard.md",
+    "docs/Sprint 2/Arquitetura-IoT-Projeto.md",
+    "docs/Sprint 2/S2_MatrizDeRiscos.md",
+    "docs/Sprint 2/S2_MatrizDeRiscos.xlsx",
+    "docs/Sprint 1/S1_MatrizDeRisco.md",
+    "docs/Sprint 1/S1-User_Stories.md",
+    "docs/Sprint 1/S1_Benchmarking.md",
+    "docs/Sprint 1/S1_Persona_e_Jornada.md",
+    "docs/Sprint 1/S1_Impacto_Industria4.0.md"
+  ]
+}
+
